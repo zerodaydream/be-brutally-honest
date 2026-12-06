@@ -1,0 +1,14 @@
+{
+  "name": "be-brutally-honest",
+  "description": "A brutally honest, web-researched verdict on your product idea before you build it.",
+  "owner": {
+    "name": "zerodaydream"
+  },
+  "plugins": [
+    {
+      "name": "be-brutally-honest",
+      "source": "./",
+      "description": "A brutally honest, web-researched verdict on your product idea before you build it."
+    }
+  ]
+}

@@ -10,7 +10,7 @@
 <p align="center"><em>Your friends will say it's a great idea. This will check.</em></p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/stars/YOUR-USERNAME/be-brutally-honest?style=flat-square&color=c8402f&label=stars" alt="GitHub stars">
+  <img src="https://img.shields.io/github/stars/zerodaydream/be-brutally-honest?style=flat-square&color=c8402f&label=stars" alt="GitHub stars">
   <img src="https://img.shields.io/badge/works%20with-Claude-c8402f?style=flat-square" alt="Works with Claude">
   <img src="https://img.shields.io/badge/size-one%20file-c8402f?style=flat-square" alt="One file">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-c8402f?style=flat-square" alt="MIT license"></a>
@@ -52,13 +52,13 @@ You have an app idea. It's 1 a.m. You've already picked the domain name.
 
 **Claude app** (web, desktop)
 
-1. Download [`be-brutally-honest.zip`](https://github.com/YOUR-USERNAME/be-brutally-honest/raw/main/be-brutally-honest.zip).
+1. Download [`be-brutally-honest.zip`](https://github.com/zerodaydream/be-brutally-honest/raw/main/be-brutally-honest.zip).
 2. In Claude, open **[Customize → Skills](https://claude.ai/customize/skills)**, choose to upload a skill, and pick the ZIP.
 
 **Claude Code** (send these as two separate prompts)
 
 ```
-/plugin marketplace add YOUR-USERNAME/be-brutally-honest
+/plugin marketplace add zerodaydream/be-brutally-honest
 ```
 ```
 /plugin install be-brutally-honest@be-brutally-honest

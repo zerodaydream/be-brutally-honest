@@ -1,0 +1,36 @@
+{
+  "name": "be-brutally-honest",
+  "version": "1.1.0",
+  "description": "A brutally honest, web-researched verdict on your product idea before you build it.",
+  "author": {
+    "name": "zerodaydream",
+    "url": "https://github.com/zerodaydream"
+  },
+  "homepage": "https://github.com/zerodaydream/be-brutally-honest",
+  "repository": "https://github.com/zerodaydream/be-brutally-honest",
+  "license": "MIT",
+  "keywords": [
+    "idea-validation",
+    "market-research",
+    "startup",
+    "product"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Be Brutally Honest",
+    "shortDescription": "An honest verdict on your product idea",
+    "longDescription": "A brutally honest, web-researched verdict on your product idea before you build it.",
+    "developerName": "zerodaydream",
+    "category": "Productivity",
+    "capabilities": [
+      "Instructions"
+    ],
+    "websiteURL": "https://github.com/zerodaydream/be-brutally-honest",
+    "defaultPrompt": [
+      "Should I build this app idea?",
+      "Quick check: does this already exist?",
+      "Find a twist for my crowded idea."
+    ],
+    "brandColor": "#C8402F"
+  }
+}

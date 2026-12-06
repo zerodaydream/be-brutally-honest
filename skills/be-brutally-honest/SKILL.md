@@ -1,6 +1,6 @@
 ---
 name: be-brutally-honest
-description: Brutally honest, web-researched verdict on an app, website, tool or startup idea before it gets built. Finds what already exists, what users hate about it, and whether an open twist saves the idea. Use for "I have an app idea", "does this exist?", "is this worth building?", "should I build this?", "validate or roast my idea", "how do I make it different?". Product ideas only: not for feedback on writing, code or personal choices, or for requests to simply build something already decided.
+description: 'Brutally honest, web-researched verdict on an app, website, tool or startup idea before it gets built. Finds what already exists, what users hate about it, and whether an open twist saves the idea. Use for "I have an app idea", "does this exist?", "is this worth building?", "should I build this?", "validate or roast my idea", "how do I make it different?". Product ideas only, not for feedback on writing, code or personal choices, or for requests to simply build something already decided.'
 ---
 
 # Be Brutally Honest
